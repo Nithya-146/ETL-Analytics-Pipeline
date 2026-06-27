@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Databases & local logs
+data/raw/
+data/processed/
+*.db
+*.log
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Editor settings
+.vscode/
+.idea/
